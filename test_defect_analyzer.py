@@ -40,20 +40,20 @@ class DefectAnalyzerTest(unittest.TestCase):
 
     def test_parses_lot_folder_and_xy_dash_filename(self):
         parser = FilenameParser()
-        record = parser.parse(Path("MFA651601500/MFA651601500X-1Y-489.png"), 1000, 1000)
+        record = parser.parse(Path("SAMPLELOT001/SAMPLELOT001X-1Y-489.png"), 1000, 1000)
 
         self.assertIsNotNone(record)
-        self.assertEqual(record.lot, "MFA651601500")
+        self.assertEqual(record.lot, "SAMPLELOT001")
         self.assertEqual(record.x, 1)
         self.assertEqual(record.y, 489)
         self.assertEqual(record.defect_type, "unknown")
 
     def test_can_infer_defect_from_folder_between_lot_and_image(self):
         parser = FilenameParser()
-        record = parser.parse(Path("MFA651601500/particle/MFA651601500X-1Y-489.png"), 1000, 1000)
+        record = parser.parse(Path("SAMPLELOT001/particle/SAMPLELOT001X-1Y-489.png"), 1000, 1000)
 
         self.assertIsNotNone(record)
-        self.assertEqual(record.lot, "MFA651601500")
+        self.assertEqual(record.lot, "SAMPLELOT001")
         self.assertEqual(record.defect_type, "particle")
 
     def test_recommender_learns_from_labeled_records(self):

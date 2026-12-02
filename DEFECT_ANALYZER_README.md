@@ -24,21 +24,21 @@
 LOT123_scratch_x120_y340.png
 lot-A123_defect-particle_x=120_y=340.jpg
 A123__open__120x340.bmp
-MFA651601500/MFA651601500X-1Y-489.png
-MFA651601500/particle/MFA651601500X-1Y-489.png
+SAMPLELOT001/SAMPLELOT001X-1Y-489.png
+SAMPLELOT001/particle/SAMPLELOT001X-1Y-489.png
 ```
 
 기본 파서로 맞지 않는 현장 파일명은 `--filename-regex`를 사용하세요.
 정규식에는 `lot`, `defect`, `x`, `y` named group이 필요합니다.
 
-`MFA651601500/MFA651601500X-1Y-489.png` 형식은 다음처럼 처리합니다.
+`SAMPLELOT001/SAMPLELOT001X-1Y-489.png` 형식은 다음처럼 처리합니다.
 
-- `MFA651601500`: lot 폴더명
+- `SAMPLELOT001`: lot 폴더명
 - `X-1`: X 좌표 1
 - `Y-489`: Y 좌표 489
 - 불량 종류가 파일명이나 폴더에 없으면 `unknown`
 
-불량 종류까지 자동 분류하려면 `MFA651601500/particle/MFA651601500X-1Y-489.png`처럼 lot 폴더 아래에 불량 종류 폴더를 두거나, 학습 라벨 CSV를 사용하세요.
+불량 종류까지 자동 분류하려면 `SAMPLELOT001/particle/SAMPLELOT001X-1Y-489.png`처럼 lot 폴더 아래에 불량 종류 폴더를 두거나, 학습 라벨 CSV를 사용하세요.
 
 ## 실행 예시
 

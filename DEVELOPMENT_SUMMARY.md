@@ -56,13 +56,13 @@ A123__open__120x340.bmp
 현장 lot 폴더 구조:
 
 ```text
-MFA651601500/
-  MFA651601500X-1Y-489.png
+SAMPLELOT001/
+  SAMPLELOT001X-1Y-489.png
 ```
 
 파싱 결과:
 
-- `lot`: `MFA651601500`
+- `lot`: `SAMPLELOT001`
 - `x`: `1`
 - `y`: `489`
 - `defect_type`: 파일명/폴더에 없으면 `unknown`
@@ -70,9 +70,9 @@ MFA651601500/
 불량 종류 폴더 포함 구조:
 
 ```text
-MFA651601500/
+SAMPLELOT001/
   particle/
-    MFA651601500X-1Y-489.png
+    SAMPLELOT001X-1Y-489.png
 ```
 
 ## 대시보드 기능
